@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Sepkitt
 - 👀 I’m interested in digital art and webdevelopment such as vue.js and nodeJs
-- 🌱 I’m currently learning Phython and Unity
+- 🌱 I’m currently learning React and Storybook
 - 📫 How to reach me Email is Sepstacks.io@gmail.com instagram is @trini3designs
 
 <!---
